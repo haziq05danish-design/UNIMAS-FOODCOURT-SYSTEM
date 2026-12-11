@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Sarawak laksa: noodle soup with prawns, egg strips and lime">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8f0d9"/><stop offset="1" stop-color="#8fd1a3"/></linearGradient>
+<linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6f8f"/><stop offset="1" stop-color="#1b4560"/></linearGradient>
+<radialGradient id="broth" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#f1a24b"/><stop offset="1" stop-color="#d4691c"/></radialGradient>
+</defs>
+<rect width="480" height="300" fill="url(#bg)"/>
+<circle cx="420" cy="50" r="95" fill="#fff" opacity=".18"/><circle cx="40" cy="260" r="100" fill="#fff" opacity=".18"/>
+<ellipse cx="240" cy="270" rx="170" ry="16" fill="#000" opacity=".14"/>
+<!-- bowl body -->
+<path d="M62 150 Q64 252 240 254 Q416 252 418 150Z" fill="url(#bowl)"/>
+<path d="M92 196 Q240 226 388 196" stroke="#f3d27a" stroke-width="5" fill="none" opacity=".9"/>
+<g fill="#f3d27a" opacity=".9"><circle cx="130" cy="209" r="4"/><circle cx="170" cy="217" r="4"/><circle cx="210" cy="221" r="4"/><circle cx="250" cy="222" r="4"/><circle cx="290" cy="219" r="4"/><circle cx="330" cy="213" r="4"/><circle cx="366" cy="205" r="4"/></g>
+<path d="M200 252 L190 270 L290 270 L280 252Z" fill="#1b4560"/>
+<!-- rim + broth -->
+<ellipse cx="240" cy="150" rx="178" ry="44" fill="#2f6f8f"/>
+<ellipse cx="240" cy="150" rx="166" ry="37" fill="url(#broth)"/>
+<!-- noodles -->
+<g stroke="#fbe8b0" stroke-width="5" fill="none" stroke-linecap="round"><path d="M110 148 Q150 128 190 146 T270 144 T360 146"/><path d="M118 158 Q160 140 200 156 T280 154 T352 156"/><path d="M130 140 Q170 124 210 138 T290 136 T340 140"/><path d="M146 166 Q190 150 230 164 T310 162"/></g>
+<!-- egg strips -->
+<g stroke="#ffd84a" stroke-width="6" stroke-linecap="round" fill="none"><path d="M150 140 L186 130"/><path d="M158 150 L196 142"/><path d="M162 132 L196 122"/></g>
+<!-- shredded chicken -->
+<g stroke="#fff4e0" stroke-width="4" stroke-linecap="round"><path d="M300 134 L328 128"/><path d="M304 144 L334 140"/><path d="M296 124 L322 116"/></g>
+<!-- prawns -->
+<path d="M220 150 Q228 116 262 122 Q290 130 280 154 Q268 140 252 142 Q240 144 232 160Z" fill="#ff8f6b" stroke="#c24a2b" stroke-width="3"/>
+<path d="M236 126 Q240 138 236 150 M250 122 Q254 136 250 148 M264 124 Q268 138 264 150" stroke="#c24a2b" stroke-width="2.5" fill="none"/>
+<path d="M280 154 Q298 160 296 174 Q280 170 272 160Z" fill="#ff8f6b" stroke="#c24a2b" stroke-width="3"/>
+<!-- coriander -->
+<g fill="#2e9e4f"><circle cx="200" cy="154" r="6"/><circle cx="214" cy="160" r="5"/><circle cx="320" cy="152" r="6"/><circle cx="130" cy="150" r="5"/><circle cx="340" cy="160" r="5"/></g>
+<!-- lime -->
+<g transform="translate(372 134)"><path d="M0 0 A30 30 0 0 1 60 0Z" fill="#9ccf3b" stroke="#5b8a1a" stroke-width="3"/><path d="M6 0 A24 24 0 0 1 54 0Z" fill="#e3f4a6"/><path d="M30 0 L30 -22 M30 0 L12 -14 M30 0 L48 -14" stroke="#9ccf3b" stroke-width="2.5"/></g>
+<!-- chopsticks -->
+<g stroke="#8b5a2b" stroke-width="5" stroke-linecap="round"><path d="M70 60 L200 130"/><path d="M92 46 L214 118"/></g>
+<!-- steam -->
+<g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"><path d="M180 108 Q170 90 182 74 Q194 58 182 42"/><path d="M240 100 Q230 82 242 66 Q254 50 242 34"/><path d="M300 108 Q290 90 302 74 Q314 58 302 42"/></g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Indonesian food: nasi goreng with fried egg, satay skewers and prawn crackers">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd6d0"/><stop offset="1" stop-color="#f08a7e"/></linearGradient>
+<linearGradient id="rice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98a3d"/><stop offset="1" stop-color="#a95b1c"/></linearGradient>
+<linearGradient id="sat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9642a"/><stop offset="1" stop-color="#7d3a12"/></linearGradient>
+</defs>
+<rect width="480" height="300" fill="url(#bg)"/>
+<circle cx="440" cy="40" r="90" fill="#fff" opacity=".18"/><circle cx="30" cy="270" r="100" fill="#fff" opacity=".18"/>
+<ellipse cx="240" cy="266" rx="195" ry="20" fill="#000" opacity=".13"/>
+<!-- banana leaf plate -->
+<ellipse cx="240" cy="190" rx="200" ry="78" fill="#3f9b52"/>
+<ellipse cx="240" cy="190" rx="200" ry="78" fill="none" stroke="#2a7a3c" stroke-width="4"/>
+<ellipse cx="240" cy="186" rx="170" ry="60" fill="#fff"/>
+<!-- nasi goreng mound -->
+<path d="M96 192 Q96 108 180 104 Q264 108 264 192 Q238 222 180 222 Q122 222 96 192Z" fill="url(#rice)" stroke="#7d3a12" stroke-width="3"/>
+<g><ellipse cx="130" cy="150" rx="8" ry="3.5" fill="#f1c77c" transform="rotate(25 130 150)"/><ellipse cx="170" cy="130" rx="8" ry="3.5" fill="#f1c77c" transform="rotate(-20 170 130)"/><ellipse cx="214" cy="148" rx="8" ry="3.5" fill="#f1c77c" transform="rotate(30 214 148)"/><ellipse cx="150" cy="186" rx="8" ry="3.5" fill="#f1c77c"/><ellipse cx="204" cy="190" rx="8" ry="3.5" fill="#f1c77c" transform="rotate(-25 204 190)"/><ellipse cx="240" cy="176" rx="8" ry="3.5" fill="#f1c77c" transform="rotate(15 240 176)"/></g>
+<g><circle cx="150" cy="164" r="4.5" fill="#e8392b"/><circle cx="196" cy="168" r="4.5" fill="#e8392b"/><circle cx="226" cy="156" r="4" fill="#4eb36a"/><circle cx="120" cy="176" r="4" fill="#4eb36a"/><circle cx="182" cy="146" r="4" fill="#4eb36a"/></g>
+<!-- fried egg -->
+<g><path d="M130 132 Q124 100 160 98 Q184 92 204 104 Q232 106 226 132 Q222 154 190 150 Q156 160 134 146Z" fill="#fff" stroke="#e4dccb" stroke-width="3"/><circle cx="176" cy="124" r="17" fill="#ffc21a" stroke="#e39a00" stroke-width="2"/><ellipse cx="170" cy="118" rx="6" ry="3.5" fill="#fff3b0" opacity=".8"/></g>
+<!-- satay skewers -->
+<g>
+<g stroke="#d9b97a" stroke-width="4" stroke-linecap="round"><path d="M276 120 L452 90"/><path d="M280 150 L456 124"/><path d="M276 180 L448 160"/></g>
+<g fill="url(#sat)" stroke="#5b2a0c" stroke-width="2.5">
+<rect x="296" y="106" width="26" height="22" rx="8" transform="rotate(-10 309 117)"/><rect x="326" y="101" width="26" height="22" rx="8" transform="rotate(-10 339 112)"/><rect x="356" y="96" width="26" height="22" rx="8" transform="rotate(-10 369 107)"/><rect x="386" y="91" width="26" height="22" rx="8" transform="rotate(-10 399 102)"/>
+<rect x="298" y="138" width="26" height="22" rx="8" transform="rotate(-8 311 149)"/><rect x="328" y="134" width="26" height="22" rx="8" transform="rotate(-8 341 145)"/><rect x="358" y="130" width="26" height="22" rx="8" transform="rotate(-8 371 141)"/><rect x="388" y="126" width="26" height="22" rx="8" transform="rotate(-8 401 137)"/>
+<rect x="296" y="168" width="26" height="22" rx="8" transform="rotate(-6 309 179)"/><rect x="326" y="165" width="26" height="22" rx="8" transform="rotate(-6 339 176)"/><rect x="356" y="162" width="26" height="22" rx="8" transform="rotate(-6 369 173)"/>
+</g>
+<g fill="#f3c27a" opacity=".6"><circle cx="304" cy="112" r="3"/><circle cx="364" cy="102" r="3"/><circle cx="336" cy="142" r="3"/><circle cx="394" cy="132" r="3"/></g>
+</g>
+<!-- prawn cracker -->
+<g transform="translate(110 236)"><ellipse cx="0" cy="0" rx="34" ry="14" fill="#f9e3a8" stroke="#d4b25c" stroke-width="3"/><ellipse cx="-6" cy="-3" rx="14" ry="5" fill="#fff5d2" opacity=".8"/></g>
+<g transform="translate(166 244)"><ellipse cx="0" cy="0" rx="28" ry="12" fill="#fbd9a0" stroke="#d4a45c" stroke-width="3"/></g>
+<!-- cucumber & tomato -->
+<g><circle cx="330" cy="226" r="16" fill="#bfe3a2" stroke="#4d9a3c" stroke-width="4"/><circle cx="330" cy="226" r="8" fill="#e6f5d4"/><circle cx="362" cy="218" r="16" fill="#bfe3a2" stroke="#4d9a3c" stroke-width="4"/><circle cx="362" cy="218" r="8" fill="#e6f5d4"/><circle cx="394" cy="206" r="15" fill="#e8392b" stroke="#a8190e" stroke-width="3"/><circle cx="394" cy="206" r="7" fill="#ff8d7a"/></g>
+<!-- steam -->
+<g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"><path d="M150 86 Q140 68 152 52 Q164 36 152 20"/><path d="M220 84 Q210 66 222 50 Q234 34 222 18"/></g>
+</svg>

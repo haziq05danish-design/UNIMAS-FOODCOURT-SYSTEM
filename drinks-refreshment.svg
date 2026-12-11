@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Drinks: iced sirap, iced tea and a glass of orange juice with straws">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4f3f5"/><stop offset="1" stop-color="#7cc9d2"/></linearGradient>
+<linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8aa5"/><stop offset="1" stop-color="#e0436f"/></linearGradient>
+<linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98a3a"/><stop offset="1" stop-color="#9b4d12"/></linearGradient>
+<linearGradient id="oj" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb52e"/><stop offset="1" stop-color="#ff8a0f"/></linearGradient>
+</defs>
+<rect width="480" height="300" fill="url(#bg)"/>
+<circle cx="440" cy="40" r="90" fill="#fff" opacity=".22"/><circle cx="30" cy="270" r="100" fill="#fff" opacity=".22"/>
+<ellipse cx="240" cy="272" rx="200" ry="14" fill="#000" opacity=".14"/>
+<!-- Left: sirap ais glass -->
+<g>
+<path d="M62 100 L146 100 L136 262 L72 262Z" fill="#fff" opacity=".55" stroke="#fff" stroke-width="3"/>
+<path d="M65 130 L143 130 L135 258 L73 258Z" fill="url(#pink)"/>
+<g fill="#fff" opacity=".6"><rect x="80" y="140" width="28" height="28" rx="5" transform="rotate(14 94 154)"/><rect x="108" y="176" width="26" height="26" rx="5" transform="rotate(-12 121 189)"/><rect x="82" y="208" width="26" height="26" rx="5" transform="rotate(8 95 221)"/></g>
+<rect x="104" y="40" width="9" height="150" rx="4" fill="#e0436f" transform="rotate(10 108 115)"/>
+<path d="M70 118 Q104 130 140 118" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
+</g>
+<!-- Middle: teh/kopi ais tall cup -->
+<g>
+<path d="M176 74 L292 74 L278 262 L190 262Z" fill="#fff" opacity=".55" stroke="#fff" stroke-width="3"/>
+<path d="M180 118 L288 118 L276 258 L192 258Z" fill="url(#tea)"/>
+<path d="M180 118 L288 118 L286 146 L182 146Z" fill="#f6e6c8" opacity=".85"/>
+<g fill="#fff" opacity=".55"><rect x="196" y="160" width="32" height="32" rx="6" transform="rotate(12 212 176)"/><rect x="236" y="190" width="30" height="30" rx="6" transform="rotate(-10 251 205)"/><rect x="200" y="222" width="28" height="28" rx="6" transform="rotate(6 214 236)"/></g>
+<rect x="244" y="22" width="9" height="170" rx="4" fill="#2f6f8f" transform="rotate(-8 248 107)"/>
+<rect x="170" y="66" width="128" height="14" rx="7" fill="#fff" stroke="#e5eef0" stroke-width="2"/>
+</g>
+<!-- Right: orange juice glass with orange slice -->
+<g>
+<path d="M334 120 L426 120 L416 262 L344 262Z" fill="#fff" opacity=".55" stroke="#fff" stroke-width="3"/>
+<path d="M337 148 L423 148 L414 258 L346 258Z" fill="url(#oj)"/>
+<g fill="#fff" opacity=".6"><circle cx="366" cy="190" r="5"/><circle cx="394" cy="214" r="4"/><circle cx="372" cy="232" r="4"/><circle cx="398" cy="176" r="3"/></g>
+<rect x="388" y="70" width="8" height="120" rx="4" fill="#4eb36a" transform="rotate(12 392 130)"/>
+<g transform="translate(424 128)"><circle r="26" fill="#ff9d1a" stroke="#e17a00" stroke-width="4"/><circle r="20" fill="#ffc45e"/><g stroke="#ff9d1a" stroke-width="2.5"><path d="M0 -20 L0 20"/><path d="M-17 -10 L17 10"/><path d="M-17 10 L17 -10"/></g></g>
+</g>
+<!-- sparkles -->
+<g fill="#fff"><path d="M40 60 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/><path d="M300 40 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/><path d="M450 200 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/></g>
+</svg>

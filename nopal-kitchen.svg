@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Hainanese chicken rice: sliced poached chicken, fragrant rice, cucumber and chilli sauce">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0c9"/><stop offset="1" stop-color="#f6c76a"/></linearGradient>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d9a4"/><stop offset="1" stop-color="#e3b777"/></linearGradient>
+</defs>
+<rect width="480" height="300" fill="url(#bg)"/>
+<circle cx="50" cy="50" r="90" fill="#fff" opacity=".2"/><circle cx="450" cy="260" r="100" fill="#fff" opacity=".2"/>
+<ellipse cx="240" cy="262" rx="190" ry="20" fill="#000" opacity=".12"/>
+<!-- plate -->
+<ellipse cx="225" cy="188" rx="190" ry="76" fill="#fff"/>
+<ellipse cx="225" cy="188" rx="190" ry="76" fill="none" stroke="#2f6f8f" stroke-width="5"/>
+<ellipse cx="225" cy="186" rx="156" ry="56" fill="#f8f4ea"/>
+<!-- rice dome -->
+<path d="M80 190 Q80 112 150 108 Q220 112 220 190 Q196 218 150 218 Q104 218 80 190Z" fill="#fff7d8" stroke="#ecd9a0" stroke-width="3"/>
+<g fill="#f2e2a8"><ellipse cx="118" cy="148" rx="7" ry="3" transform="rotate(25 118 148)"/><ellipse cx="150" cy="134" rx="7" ry="3" transform="rotate(-20 150 134)"/><ellipse cx="176" cy="156" rx="7" ry="3" transform="rotate(30 176 156)"/><ellipse cx="136" cy="176" rx="7" ry="3"/><ellipse cx="170" cy="190" rx="7" ry="3" transform="rotate(-25 170 190)"/><ellipse cx="106" cy="184" rx="7" ry="3" transform="rotate(15 106 184)"/></g>
+<!-- sliced chicken -->
+<g stroke="#c9985a" stroke-width="3">
+<path d="M196 150 Q206 120 250 124 Q272 150 252 182 Q218 188 196 150Z" fill="url(#sk)"/>
+<path d="M230 138 Q246 112 290 120 Q308 150 288 180 Q254 190 230 138Z" fill="url(#sk)"/>
+<path d="M266 142 Q284 116 330 128 Q346 158 322 186 Q288 194 266 142Z" fill="url(#sk)"/>
+<path d="M298 154 Q318 128 360 142 Q372 170 346 194 Q314 200 298 154Z" fill="url(#sk)"/>
+</g>
+<g fill="#fff4de" opacity=".8"><path d="M214 140 Q226 132 240 136 Q230 148 214 148Z"/><path d="M252 134 Q268 126 282 132 Q270 146 252 144Z"/><path d="M288 142 Q304 134 318 140 Q306 152 288 152Z"/><path d="M318 154 Q334 146 346 154 Q334 166 318 164Z"/></g>
+<!-- cucumber -->
+<g><circle cx="380" cy="214" r="17" fill="#bfe3a2" stroke="#4d9a3c" stroke-width="4"/><circle cx="380" cy="214" r="9" fill="#e6f5d4"/><circle cx="352" cy="226" r="17" fill="#bfe3a2" stroke="#4d9a3c" stroke-width="4"/><circle cx="352" cy="226" r="9" fill="#e6f5d4"/></g>
+<!-- tomato slice + coriander -->
+<circle cx="116" cy="226" r="15" fill="#e8392b" stroke="#a8190e" stroke-width="3"/><circle cx="116" cy="226" r="7" fill="#ff8d7a"/>
+<g fill="#2e9e4f"><circle cx="150" cy="232" r="6"/><circle cx="162" cy="238" r="5"/></g>
+<!-- chilli sauce dish -->
+<ellipse cx="410" cy="144" rx="46" ry="20" fill="#fff" stroke="#2f6f8f" stroke-width="4"/>
+<ellipse cx="410" cy="142" rx="34" ry="13" fill="#e2301f"/>
+<ellipse cx="402" cy="138" rx="12" ry="4" fill="#ff7d5c" opacity=".7"/>
+<!-- soup bowl -->
+<g transform="translate(372 36)"><path d="M0 28 Q4 66 40 68 Q76 66 80 28Z" fill="#fff" stroke="#2f6f8f" stroke-width="4"/><ellipse cx="40" cy="28" rx="40" ry="11" fill="#fff" stroke="#2f6f8f" stroke-width="4"/><ellipse cx="40" cy="29" rx="32" ry="7" fill="#f4d98a"/><circle cx="32" cy="29" r="2.5" fill="#fff4cc"/><circle cx="50" cy="30" r="2.5" fill="#fff4cc"/><circle cx="64" cy="28" r="3" fill="#4eb36a"/></g>
+<g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"><path d="M394 30 Q386 16 396 4"/><path d="M414 30 Q406 16 416 4"/></g>
+</svg>

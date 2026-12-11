@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Western food: cheeseburger with a carton of french fries">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9e8ff"/><stop offset="1" stop-color="#8fb4ee"/></linearGradient>
+<linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2b25c"/><stop offset="1" stop-color="#cf7f2a"/></linearGradient>
+<linearGradient id="carton" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9261c"/><stop offset="1" stop-color="#a81710"/></linearGradient>
+</defs>
+<rect width="480" height="300" fill="url(#bg)"/>
+<circle cx="440" cy="40" r="90" fill="#fff" opacity=".2"/><circle cx="30" cy="270" r="100" fill="#fff" opacity=".2"/>
+<ellipse cx="240" cy="268" rx="200" ry="18" fill="#000" opacity=".14"/>
+<!-- fries -->
+<g>
+<g fill="#f7d24a" stroke="#d9a91f" stroke-width="2">
+<rect x="318" y="60" width="16" height="110" rx="3" transform="rotate(-14 326 115)"/>
+<rect x="340" y="46" width="16" height="120" rx="3" transform="rotate(-4 348 106)"/>
+<rect x="364" y="58" width="16" height="112" rx="3" transform="rotate(8 372 114)"/>
+<rect x="386" y="72" width="16" height="100" rx="3" transform="rotate(18 394 122)"/>
+<rect x="330" y="72" width="16" height="100" rx="3" transform="rotate(4 338 122)"/>
+<rect x="354" y="66" width="16" height="104" rx="3" transform="rotate(-8 362 118)"/>
+</g>
+<path d="M310 150 L420 150 L408 262 L322 262Z" fill="url(#carton)"/>
+<path d="M310 150 L420 150 L418 170 L312 170Z" fill="#fff" opacity=".25"/>
+<text x="365" y="222" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="24" fill="#ffe27a">FRIES</text>
+</g>
+<!-- burger -->
+<g>
+<ellipse cx="170" cy="250" rx="125" ry="14" fill="#fff" opacity=".6"/>
+<!-- bottom bun -->
+<path d="M60 218 Q60 246 90 248 L250 248 Q280 246 280 218Z" fill="url(#bun)" stroke="#a8601a" stroke-width="3"/>
+<!-- patty -->
+<rect x="54" y="192" width="232" height="30" rx="15" fill="#6b3a1d" stroke="#3f200d" stroke-width="3"/>
+<g stroke="#3f200d" stroke-width="3" opacity=".6"><path d="M90 200 L100 214"/><path d="M130 200 L140 214"/><path d="M170 200 L180 214"/><path d="M210 200 L220 214"/><path d="M250 200 L260 214"/></g>
+<!-- cheese -->
+<path d="M58 190 L282 190 L262 214 L240 192 L204 220 L176 192 L120 192 L98 218 L80 192Z" fill="#ffc72c" stroke="#d99a05" stroke-width="2.5"/>
+<!-- tomato -->
+<rect x="64" y="172" width="212" height="18" rx="9" fill="#e8392b" stroke="#a8190e" stroke-width="2.5"/>
+<!-- lettuce -->
+<path d="M52 172 Q70 150 90 170 Q110 148 130 170 Q150 148 170 170 Q190 148 210 170 Q230 148 250 170 Q270 150 288 172 Q270 188 250 176 Q230 190 210 176 Q190 190 170 176 Q150 190 130 176 Q110 190 90 176 Q70 190 52 172Z" fill="#6cc04a" stroke="#3d8a26" stroke-width="2.5"/>
+<!-- top bun -->
+<path d="M62 150 Q62 74 170 72 Q278 74 278 150 Q278 164 262 166 L78 166 Q62 164 62 150Z" fill="url(#bun)" stroke="#a8601a" stroke-width="3"/>
+<g fill="#fff3cf" stroke="#d9b36a" stroke-width="1"><ellipse cx="120" cy="104" rx="8" ry="4" transform="rotate(-20 120 104)"/><ellipse cx="160" cy="92" rx="8" ry="4"/><ellipse cx="204" cy="100" rx="8" ry="4" transform="rotate(20 204 100)"/><ellipse cx="140" cy="128" rx="8" ry="4" transform="rotate(10 140 128)"/><ellipse cx="186" cy="124" rx="8" ry="4" transform="rotate(-15 186 124)"/><ellipse cx="232" cy="124" rx="8" ry="4" transform="rotate(25 232 124)"/><ellipse cx="94" cy="130" rx="8" ry="4" transform="rotate(-25 94 130)"/></g>
+<path d="M90 110 Q110 88 140 82" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".35"/>
+</g>
+</svg>
